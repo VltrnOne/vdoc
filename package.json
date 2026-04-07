@@ -1,0 +1,43 @@
+{
+  "name": "vdoc-generator",
+  "version": "1.0.0",
+  "description": "VLTRN VDOC Protocol - Institutional Grade PDF Generator",
+  "main": "generator.js",
+  "bin": {
+    "vdoc": "./cli.js"
+  },
+  "scripts": {
+    "generate": "node generator.js",
+    "test": "node test-generator.js",
+    "sample": "node generate-samples.js",
+    "convert": "node convert-md-batch.js",
+    "convert:dry": "node convert-md-batch.js --dry-run"
+  },
+  "keywords": [
+    "vdoc",
+    "vltrn",
+    "pdf",
+    "institutional",
+    "documents"
+  ],
+  "author": "VLTRN",
+  "license": "PROPRIETARY",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "dayjs": "^1.11.10",
+    "fs-extra": "^11.2.0",
+    "handlebars": "^4.7.8",
+    "js-sha3": "^0.9.3",
+    "marked": "^12.0.2",
+    "ora": "^8.0.1",
+    "puppeteer": "^21.6.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VltrnOne/vdoc.git"
+  }
+}
